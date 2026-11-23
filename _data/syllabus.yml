@@ -159,6 +159,10 @@ extra_links_col3:
     title: Week 13 Extra Practice
     link: https://www.youtube.com/playlist?list=PLBGtVIDX55jk
     label: video
+  - date: 2026-11-23
+    title: Week 14 Guide
+    link: /assets/guides/fall26/week14.pdf
+    label: guide
 
 # The days of the week we have class on. Ranges from Sunday = 0 and Saturday = 6.
 # For example, for a semester with Tu/Th lectures, put ['2', '4'].
