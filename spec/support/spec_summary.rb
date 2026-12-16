@@ -49,9 +49,7 @@ end
 
 def nicely_print(hash)
   hash.each_value do |values|
-    # rubocop:disable RSpec/Output
-    values.each { |item| puts item }
-    # rubocop:enable RSpec/Output
+    values.each { |item| puts item } # rubocop:disable RSpec/Output
   end
 end
 
