@@ -47,9 +47,7 @@ module Jekyll
 
         @file_extension = extension
         @comment_chars = comment_chars
-        # rubocop:disable Lint/NonLocalExitFromIterator
-        return
-        # rubocop:enable Lint/NonLocalExitFromIterator
+        return # rubocop:disable Lint/NonLocalExitFromIterator
       end
 
       raise ArgumentError,
